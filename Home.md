@@ -13,11 +13,11 @@ Je leert hoe je eerstejaars studenten kan begeleiden bij het uitvoeren van leert
 
 ## Werkwijze
 
-Met een mentorteam begeleid je een groepje eerstejaars. Op maandag, woensdag en vrijdag help je studenten tijdens de lessen. Maak in Teams een chat groep aan (als deze er nog niet is) met de tweedejaars mentoren die op dezelfde dag aanwezig zijn, zo kunnen jullie elkaar gemakkelijk bereiken. 
+Met een mentorteam begeleid je een groepje eerstejaars. Op maandag, woensdag en vrijdag help je studenten tijdens de lessen.
 
 De squad leader van jaar 1 moet op de hoogte zijn van welke studenten op welke dag aanwezig zullen zijn. 
 
-Wekelijks krijg je tijdens de les jaar 2 feedback van een docent op de reviews die je eerstejaars hebt gegeven.
+Wekelijks krijg je tijdens de les in jaar 2 feedback van een docent op de reviews die je eerstejaars hebt gegeven.
 
 Jouw taken bestaan uit: 
 
