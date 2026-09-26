@@ -34,7 +34,7 @@ Jouw taken bestaan uit:
 
 Deze opdracht is done als:
 
-- [ ] Je bent conform afspraak aanwezig als mentor in jaar 1 en je hebt feedback gekregen op je reviews
+- [ ] Je bent conform afspraak aanwezig als mentor in jaar 1 en je hebt feedback gekregen op je reviews tijdens de workshops in jaar 2
 - [ ] Je hebt aantoonbaar eerstejaars studenten begeleid bij het uitvoeren van verschillende opdrachten tijdens de workshops
 - [ ] Je hebt code en design van projecten van eerstejaars studenten gereviewed en passende feedback gegeven in issues
 
