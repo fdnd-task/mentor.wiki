@@ -17,7 +17,7 @@ Met een mentorteam begeleid je een groepje eerstejaars. Op maandag, woensdag en 
 
 De squad leader van jaar 1 moet op de hoogte zijn van welke studenten op welke dag aanwezig zullen zijn. 
 
-Tijdens de workshop in jaar 2 krijgt je feedback op de reviews die je eerstejaars hebt gegeven van een coach.
+Tijdens de workshop in jaar 2 krijgt je feedback van een docent op de reviews die je eerstejaars hebt gegeven.
 
 Jouw taken bestaan uit: 
 
