@@ -43,7 +43,6 @@ Jouw taken bestaan uit:
     </tr>
   </thead>
   <tbody>
-
     <tr>
       <td>A</td>
       <td>A</td>
@@ -82,7 +81,6 @@ Jouw taken bestaan uit:
     <tr>
       <td colspan="3">Planning groep A: Sprint 2 wk 1, Sprint 2 wk 3, Sprint 3 wk2, Sprint 4 wk 2, Sprint 5 wk 1, Sprint 5 wk 3, Sprint 6 wk2</td>
     </tr>
-
     <tr>
       <td>B</td>
       <td>B</td>
@@ -126,7 +124,6 @@ Jouw taken bestaan uit:
     <tr>
       <td colspan="3">Planning groep B: Sprint 2 wk 2, Sprint 3 wk 1, Sprint 4 wk1 , Sprint 4 wk3, Sprint 5 wk2, Sprint 6 wk1, Sprint 6 wk3</td>
     </tr>
-
   </tbody>
 </table>
 
